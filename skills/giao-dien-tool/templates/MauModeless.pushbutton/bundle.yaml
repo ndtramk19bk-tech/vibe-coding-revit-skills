@@ -1,0 +1,5 @@
+title:
+  en_us: Sample Panel
+tooltip: Mẫu cửa sổ modeless dùng ui_kit.
+engine:
+  persistent: 'true'
